@@ -26,6 +26,14 @@ lib/
 
 ## Screenshots
 
+### Android
+
+| Листа на испити | Детали за испит |
+|---|---|
+| ![](screenshots/android_list.png) | ![](screenshots/android_details.png) |
+
+### Web
+
 | Листа на испити | Листа на испити (крај) |
 |---|---|
 | ![](screenshots/list1.png) | ![](screenshots/list2.png) |
